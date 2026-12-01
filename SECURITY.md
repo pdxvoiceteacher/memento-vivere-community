@@ -1,6 +1,6 @@
-# Security policy for the source preview
+# Security policy
 
-Memento is a local software preview. There is no supported production release,
+Memento is currently a limited alpha. There is no supported production release,
 security certification, guaranteed response time or promise of unattended
 delivery after logout or reboot. Report the exact source revision with a finding.
 

@@ -1,9 +1,9 @@
 # Contributing to Memento Vivere
 
 Start with [README.md](README.md), [SECURITY.md](SECURITY.md) and
-[PRIVACY.md](PRIVACY.md). The public source preview and any binary release are
-separate review scopes. The [release review](docs/PUBLIC_RELEASE_REVIEW.md)
-records unresolved publication decisions; this document does not clear them.
+[PRIVACY.md](PRIVACY.md). Source contributions and binary releases are separate review scopes.
+The [release notes](https://github.com/pdxvoiceteacher/memento-vivere-community/releases/tag/v0.8.0a1)
+describe the current limited alpha and its qualification boundaries.
 
 ## Make a reviewable change
 
