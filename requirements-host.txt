@@ -1,0 +1,8 @@
+# Optional authenticated host; does not replace the core local-editor requirements.
+-r requirements.txt
+mcp==2.3.0
+PyJWT==2.15.1
+cryptography==50.0.1
+pydantic==2.13.5
+anyio==4.15.1
+httpx==0.28.1

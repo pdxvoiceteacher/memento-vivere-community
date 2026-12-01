@@ -1,0 +1,7 @@
+{
+  "client_id": "REPLACE_WITH_EXACT_CLIENT_ID",
+  "redirect_uris": ["https://chatgpt.com/REPLACE_WITH_REDIRECT_FROM_CONNECTION_UI"],
+  "token_endpoint_auth_method": "none",
+  "registration_mode": "predefined",
+  "resource": "https://api.openai.com/v1/mcp/REPLACE_WITH_TUNNEL_ID"
+}

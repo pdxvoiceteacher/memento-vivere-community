@@ -1,0 +1,2 @@
+# Hash-locked artifact for qualifying the runtime signer dependency.
+standardwebhooks==1.1.0 --hash=sha256:9a88d48a1f198be61517fc7ad328cf58ba02b73f0fbd8941d4213e9c0b6c2a61

@@ -1,0 +1,16 @@
+{
+  "schema_id": "memento-vivere.owner-host.v1",
+  "enabled": false,
+  "events_enabled": false,
+  "issuer": "https://issuer.example.invalid",
+  "resource": "https://memento.example.invalid/mcp",
+  "subject": "REPLACE_WITH_VERIFIED_ISSUER_SUBJECT",
+  "oauth_client": "REPLACE_WITH_PROVISIONED_CLIENT_ID",
+  "tenant_id": "REPLACE_WITH_CONFIGURED_TENANT",
+  "owner_id": "REPLACE_WITH_LOCAL_APP_OWNER_ID",
+  "owner_version": 1,
+  "profile_id": "REPLACE_WITH_PROFILE_ID",
+  "public_keys": {
+    "REPLACE_WITH_VERIFIED_ISSUER_KEY_ID": "REPLACE_WITH_AUTHENTICATED_RSA_PUBLIC_KEY_PEM"
+  }
+}

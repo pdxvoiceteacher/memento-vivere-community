@@ -1,0 +1,47 @@
+{
+  "qualified_at_utc": "2026-11-05",
+  "package": "standardwebhooks",
+  "version": "1.1.0",
+  "license_expression": "MIT",
+  "requires_python": ">=3.9",
+  "requires_dist": null,
+  "pypi_metadata_url": "https://pypi.org/pypi/standardwebhooks/1.1.0/json",
+  "pypi_project_url": "https://pypi.org/project/standardwebhooks/1.1.0/",
+  "downloaded_artifacts": {
+    "standardwebhooks-1.1.0-py3-none-any.whl": {
+      "sha256": "9a88d48a1f198be61517fc7ad328cf58ba02b73f0fbd8941d4213e9c0b6c2a61",
+      "bytes": 3538
+    },
+    "standardwebhooks-1.1.0.tar.gz": {
+      "sha256": "e5cb66e21a6356ebb9375aeb57f1348583323015808d475a7c1baaa4b718068a",
+      "bytes": 3232
+    }
+  },
+  "wheel_sdist_python_source_equal": true,
+  "memento_signing_sha256": "997a83352d5e90d41f4482bcfc5f569258fd09298e04a67a41ca269fad276067",
+  "license_note": "MIT declared by the PyPI wheel/sdist. Full copyright/license notice was absent from both distribution archives; captured separately from the official Python-library LICENSE (not repository-root Apache license).",
+  "upstream_main_is_release_artifact": false,
+  "global_install_performed": false,
+  "live_network_tests_performed": false,
+  "package_download_network_used": true,
+  "test_result_summary": "Recommended outbound adapter: 47 host + 13 existing signing + 18 interop/adapter checks passed; these overlap earlier baseline runs and are not additive unique coverage.",
+  "recommendation": "Adopt official public outbound sign API behind strict UTF-8 adapter; retain deterministic local verifier.",
+  "candidate_signing_sha256": "3c49056cbfbb51a5543d21922cf38287bb8d864d0c6bdd5b597622d9f4f17e6c",
+  "qualified_tests": {
+    "original_signing_and_official_interop": 29,
+    "original_host": 47,
+    "outbound_adapter_host": 47,
+    "outbound_adapter_existing_signing": 13,
+    "outbound_adapter_interop": 18
+  },
+  "production_files_mutated": false,
+  "candidate_location": "signer_candidate",
+  "decision": "Use official Webhook.sign behind strict prevalidation for exact UTF-8 MCP wire bytes; retain deterministic local verification.",
+  "qualified_against_main": "f1ddfa25eeb151c7bf02ecbf7a7271be92c75781",
+  "results": {
+    "delivery_editor": 47,
+    "signing_regressions": 13,
+    "interop_adapter": 18,
+    "live_network": false
+  }
+}

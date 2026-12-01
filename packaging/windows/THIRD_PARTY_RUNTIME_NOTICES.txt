@@ -1,0 +1,64 @@
+Memento Vivere public Windows preview - runtime notices
+
+Memento project source remains under its applicable MPL-2.0 scope. The complete
+project license and source are included under app/. Imported source retains its
+notices. Third-party runtime components are not relicensed by the project MPL.
+Review project provenance/rights status separately before public publication.
+
+Python 3.14.10 is the official PSF embeddable Windows distribution. Its complete
+license, copyright and incorporated-component terms are in runtime/LICENSE.txt.
+Only isolated _pth paths are changed and dependency wheels are added; interpreter
+and standard-library binaries are unmodified. Microsoft runtime DLLs retain the
+specific distribution conditions stated in that license; they are included only
+as part of this Windows application, not as an independent SDK or new license.
+
+Production packages, with exact retained upstream license text in the matching
+runtime/Lib/site-packages/*.dist-info/licenses directory:
+anyio 4.16.0 - MIT
+attrs 26.1.0 - MIT
+click 8.5.1 - BSD-3-Clause
+h11 0.16.0 - MIT
+idna 3.20 - BSD-3-Clause
+jsonschema 4.26.0 - MIT
+jsonschema-specifications 2025.9.1 - MIT
+pypdf 7.2.0 - BSD-3-Clause
+referencing 0.37.0 - MIT
+rpds-py 2026.9.1 - MIT
+standardwebhooks 1.1.0 - MIT (LICENSE.from-upstream; exact source comparison
+  and immutable license URL recorded in public_inputs.json)
+starlette 1.6.0 - BSD-3-Clause
+typing-extensions 4.16.0 - PSF-2.0
+tzdata 2026.6 - Apache-2.0 (IANA database terms are retained in its license files)
+uvicorn 0.52.3 - BSD-3-Clause
+
+These labels summarize package metadata, not an independent certification of
+every transitive native component or every upstream rights claim. Full retained
+license texts control. public_inputs.json records the exact official wheel URLs,
+checksums, supplemental source relationship and all included license-file hashes.
+The original 0.8.0a1 installer (SHA-256
+9e89543cc584d07f700a84ef1e868bb394d1b26577e8ea04270c787c7b8f2eaa)
+did not include the native Rust notice texts. This successor supplies the exact
+17-component SBOM/Cargo.lock-matched notices and conservative official Rust
+standard-library copyright material. The following seven reviewed files under
+app/packaging/windows/ are mandatory and hash-pinned by the public builder:
+  RUST_COMPONENT_NOTICES.txt
+  rust-standard-library/COPYRIGHT
+  rust-standard-library/LICENSE-APACHE
+  rust-standard-library/LICENSE-MIT
+  rust-standard-library/COPYRIGHT-library.html
+  MICROSOFT_WINDOWS_RUNTIME_CONDITIONS.txt
+  WINDOWS_DISTRIBUTION_TERMS.txt
+The Rust notice set is conservative, not a binary link map. Unicode terms and
+the LLVM exception retain their own scope. The component-only Microsoft terms
+preserve the supplied PSF Windows binary's conditional redistribution route;
+they do not relicense Memento or require a new Visual Studio purchase.
+The public installer requires interactive review/acceptance and refuses silent
+installation. This packaging correction does not establish recipient acceptance
+or a complete fresh-install/upgrade/uninstall qualification. The original
+installer and its successful bounded launch evidence retain their original hash.
+
+Installer built with Inno Setup by Jordan Russell and Martijn Laan:
+https://jrsoftware.org/
+Inno Setup's build distribution is not shipped in the application. Its license
+permits use for any purpose under its conditions; its origin is not misrepresented.
+The Memento preview installer is unsigned. No upstream author endorses Memento.

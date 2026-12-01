@@ -1,0 +1,27 @@
+Memento Vivere — source preview
+
+The project follows the MPL-2.0 posture for material controlled by Ultra Verba,
+Lux Mentis (UVLM) or otherwise licensable by the project, as explained in
+LICENSE_SCOPE.md. LICENSE contains the unmodified MPL-2.0 text. Applicable
+third-party material retains its own notices and license scope.
+
+The retained Control Anchor upstream notice identifies:
+Copyright 2026 Thomas Prislac and Ultra Verba, Lux Mentis contributors.
+This attribution identifies the upstream project; it is not a finding of
+exclusive ownership or completed file-level rights clearance for every file.
+
+Source precedent:
+pdxvoiceteacher/triadicbrain-open-alpha
+Commit c88e20ced9978513e806f821a423683deec2e6f7
+LICENSE, LICENSE_SCOPE.md, and NOTICE
+
+Upstream notices and separately licensed material must accompany applicable
+imports. AI systems are not represented as contributors or rightsholders.
+Provenance and formal-release review remain on HOLD. That internal status does
+not narrow or revoke existing license rights.
+
+Private operational records and separately attributed papers are outside the
+proposed public source preview. Their original evidence and rights status are
+preserved privately; this notice does not replace or negate historical results.
+Source availability does not certify recurring delivery, source comprehension,
+production readiness or public redistribution of a privately retained runtime.

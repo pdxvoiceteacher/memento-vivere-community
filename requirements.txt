@@ -1,0 +1,8 @@
+jsonschema==4.26.0
+starlette==1.6.0
+uvicorn==0.52.3
+# Windows usually has no system IANA time-zone database.
+tzdata; sys_platform == "win32"
+standardwebhooks==1.1.0
+# Pure-Python PDF page-text parser; no OCR or crypto extras.
+pypdf==7.2.0

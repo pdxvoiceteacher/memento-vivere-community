@@ -1,0 +1,41 @@
+name: Bug report with disposable evidence
+description: Report an ordinary app problem without private data or credentials.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For security issues, follow SECURITY.md instead of posting exploit details here.
+        Never attach a workspace database, private note/source, callback URL, token,
+        credential-store entry or unredacted log. Use fake text and disposable state.
+  - type: input
+    id: version
+    attributes:
+      label: App version or exact source commit
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: OS and installation method
+      placeholder: Windows 11 x64, source preview or installer version
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps using disposable state and fake content
+      description: Include what you expected and what actually happened.
+    validations:
+      required: true
+  - type: textarea
+    id: status
+    attributes:
+      label: Sanitized status or finite diagnostic code
+      description: Separate attempted delivery, response and source use. Omit private content.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before submitting
+      options:
+        - label: I removed credentials, private documents, account details and user databases.
+          required: true

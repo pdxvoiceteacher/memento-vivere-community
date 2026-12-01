@@ -1,0 +1,5 @@
+-r requirements.txt
+httpx==0.28.1
+# Offline connection-plan/optional-host authentication tests; not local runtime inputs.
+PyJWT==2.15.1
+cryptography==50.0.1

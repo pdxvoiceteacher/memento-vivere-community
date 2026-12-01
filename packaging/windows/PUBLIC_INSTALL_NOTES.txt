@@ -1,0 +1,57 @@
+Memento Vivere Local Preview 0.8.0a1 - unsigned public-preview candidate
+
+Memento sends your approved core instructions and source references to a local
+model on your chosen schedule. It helps an assistant check context drift; a
+response alone does not prove that it read a source or followed your guidance.
+
+This per-user Windows installer includes official PSF Python and exact runtime
+dependencies. No terminal, administrator access, PowerShell policy change,
+subscription or paid service is required. Verify the separately supplied SHA-256.
+The preview is unsigned; do not bypass a Windows security warning automatically.
+
+The installer does not start Memento unless you select its unchecked launch
+option. It does not stop an existing editor or change running code. Release
+folders remain separate. Open Memento Vivere Local Preview from Start when
+ready. The editor uses http://127.0.0.1:8768/ on this PC only. Open editor and
+Stop Memento are in its small native window; closing the browser does not stop it.
+
+Existing stable data at %LOCALAPPDATA%\MementoVivere-local is preserved: notes,
+settings, approvals, timing, enabled connections and past attempts. Installing
+does not reset owner approvals, start a new reminder or replay uncertain work.
+The first adoption of an older legacy workspace remains a separate reviewed
+copy-and-disarm step, requiring fresh timing and connection approval. The
+installer itself never selects, copies or adopts data. Do not copy a running
+database, merge stores or remove uncertain attempts to make a retry possible.
+
+For a new reminder, enter core instructions, add exact source labels and URLs
+or local paths, review the exact draft, approve timing, and choose a downloaded
+model from an already-running local Ollama server. Saving or discovering a model
+does not enable delivery. Exact connection review and approval are separate.
+Unchanged approved recurring reminders do not require a new popup each time.
+
+References only is the default. An agent with its own authorized document tools
+can open an assigned URL; passing that URL does not require Memento to sign in.
+The direct Ollama connection has no browser, Drive connector or file tools.
+Optional Read assigned sources with each reminder lets Memento read supported
+sources and include bounded extracted text, after a separate preview/approval.
+PDF/DOCX extraction omits images, layout or other unsupported content; compare
+the full preview with the source. Original file attachments are not supported by
+the direct Ollama connection. A model name does not add an attachment capability.
+Optional provider connections require their own setup and explicit permission;
+no provider client registration, account, credentials or access is bundled.
+
+Use nonsensitive text. The local store is unencrypted; other programs running
+as your Windows user share access. Local Ollama is a trusted same-user service.
+Model digest checks do not atomically bind an Ollama mutable tag to that digest.
+The app and Ollama must be running and the PC awake for local reminders.
+Installation does not establish automatic startup after logout or reboot.
+
+No service, scheduled startup task, PATH change, firewall rule, public listener,
+cloud delivery, model download or delivery approval is created. Uninstall keeps
+user data and lock files. Test-only clients are not production dependencies.
+Uninstall does not disconnect optional providers or revoke consent; protected
+Windows Credential Manager entries can remain. Use and verify Disconnect first
+if you want to remove that connection, and retain an uncertain cleanup status.
+Python and dependency licenses are retained; see THIRD_PARTY_RUNTIME_NOTICES.txt
+and runtime/LICENSE.txt. This candidate is not a qualified clean-machine Setup
+result, a signed release, an ownership certification or a reliability guarantee.
