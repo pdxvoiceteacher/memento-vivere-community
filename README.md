@@ -4,7 +4,7 @@
 
 [![Release: Windows x64 unsigned alpha](https://img.shields.io/badge/release-Windows%20x64%20unsigned%20alpha-orange)](https://github.com/pdxvoiceteacher/memento-vivere-community/releases/tag/v0.8.0a1)
 [![Application source license: MPL 2.0](https://img.shields.io/badge/application%20source-MPL--2.0-blue)](#licenses-and-notices)
-[![CI: no public runs](https://img.shields.io/badge/CI-no%20public%20runs-lightgrey)](https://github.com/pdxvoiceteacher/memento-vivere-community/actions)
+[![Offline source checks](https://github.com/pdxvoiceteacher/memento-vivere-community/actions/workflows/public-preview.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/pdxvoiceteacher/memento-vivere-community/actions/workflows/public-preview.yml)
 
 Memento Vivere is a local-first tool for bringing your approved instructions and sources back into an AI assistant’s working context. Keep project decisions, handoff notes, and references together. You choose the exact guidance, timing, and destination.
 
