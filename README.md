@@ -48,7 +48,7 @@ Open `http://127.0.0.1:8768/` on the same computer. Use a new trial state direct
 3. Review the exact guidance and choose when and where it may go. Delivery starts off in a fresh workspace.
 4. Check what arrived. A send, a model reply, and evidence that it used a source are different things.
 
-This alpha’s direct local connection supports **Ollama** with an already-running compatible model. That route needs no cloud account or API key. The app does not install Ollama or download a model. Other local runtimes are not verified for direct delivery. **Copy to DOT** lets you manually transfer guidance to another assistant. ChatGPT integration is a separate configuration; the installer does not connect or subscribe a ChatGPT workspace. Memento does not change model weights or guarantee recall.
+This alpha’s direct local connection supports **[Ollama](https://ollama.com/)** with an already-running compatible model. That route needs no cloud account or API key. The app does not install Ollama or download a model. Other local runtimes are not verified for direct delivery. **Copy to DOT** lets you manually transfer guidance to another assistant. ChatGPT integration is a separate configuration; the installer does not connect or subscribe a ChatGPT workspace. Memento does not change model weights or guarantee recall.
 
 ## What’s verified
 
