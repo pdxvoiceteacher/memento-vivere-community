@@ -8,6 +8,10 @@
 
 Memento Vivere is a local-first tool for bringing your approved instructions and sources back into an AI assistant’s working context. Keep project decisions, handoff notes, and references together. You choose the exact guidance, timing, and destination.
 
+## See what stays under your control
+
+**[Take the two-minute tour](docs/TWO_MINUTE_TOUR.md).** Save a volunteer handoff note and a source reference, then reopen the editor. See exactly what Memento kept and what is still off. The illustrated tour needs no install, account, or model; to try it yourself, start the editor using [Run from source](#run-from-source).
+
 ## Download and try it
 
 | What you want | Download |
