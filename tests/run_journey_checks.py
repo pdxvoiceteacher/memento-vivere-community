@@ -12,6 +12,7 @@ import socket
 import subprocess
 import sys
 import threading
+import time
 import unittest
 from unittest.mock import patch
 
@@ -82,9 +83,21 @@ if __name__ == '__main__':
         raise SystemExit('Use python -I -B tests/run_journey_checks.py')
     if '--worker' in sys.argv:
         raise SystemExit(worker())
+    # The first hosted Windows run reached the 180-second limit in the
+    # record-capacity check. Keep the full selection and a finite deadline.
+    deadline_seconds = 420 if os.name == 'nt' else 180
+    started = time.monotonic()
     try:
-        result = subprocess.run([sys.executable, '-I', '-B', __file__, '--worker'], timeout=180)
-        raise SystemExit(result.returncode)
+        result = subprocess.run(
+            [sys.executable, '-I', '-B', __file__, '--worker'],
+            timeout=deadline_seconds,
+        )
     except subprocess.TimeoutExpired:
-        print('BLOCKED: OFFLINE_JOURNEY_EXCEEDED_180_SECONDS; no automatic retry')
+        print(f'BLOCKED: OFFLINE_JOURNEY_EXCEEDED_{deadline_seconds}_SECONDS; no automatic retry', flush=True)
         raise SystemExit(2)
+    finally:
+        print(json.dumps({
+            'journey_deadline_seconds': deadline_seconds,
+            'journey_elapsed_seconds': round(time.monotonic() - started, 3),
+        }), flush=True)
+    raise SystemExit(result.returncode)
