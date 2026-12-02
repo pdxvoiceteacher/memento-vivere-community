@@ -10,6 +10,8 @@ In **Write a note**, choose **Use my own instructions — clear starting text** 
 
 > For the next volunteer handoff, list the open jobs and flag any job without a named owner. Don't guess who owns it.
 
+For this supplied example, open **Who prepared this text?** and choose **Model prepared or rephrased text**. Choose **User supplied text** when using wording you wrote yourself. The origin label records how the text was prepared; selecting it does not run a model.
+
 Under **Reference sources**, choose **+ Add source**. Set the label to `Volunteer checklist (example)` and the reference to `https://example.invalid/volunteer-checklist`. This address is intentionally non-resolving: the exercise needs only a reference, not a document fetch.
 
 Choose **Save & preview**. Compare the displayed words and reference to what you entered. Leave approval unchecked and leave timing and delivery off.
